@@ -11,8 +11,7 @@ type Product = {
   name: string;
   description: string;
   price: string;
-  cents: string;
-  billingFrequency: string;
+  popular: boolean;
   features: Array<string>;
   purchaseBtnTitle: string;
   purchaseLink: string;
@@ -27,10 +26,14 @@ interface PricingSectionProps {
   pricing: {
     title: string;
     subTitle: string;
-    starterKit: Product;
-    professionalToolbox: Product;
+    badge: string;
+    thirdOption: string;
+    btnText: string;
+    packages: Product[];
   };
 }
+
+const { packages } = pricing;
 ---
 
 <section
@@ -47,105 +50,80 @@ interface PricingSectionProps {
       {pricing.subTitle}
     </p>
   </div>
-  {/* Contains two main product blocks */}
-  <div class="flex flex-wrap items-center justify-center gap-4 sm:gap-0">
-    {/* Starter Kit product details */}
-    <div
-      class="w-full rounded-xl bg-gray-800 p-6 sm:w-1/2 sm:rounded-r-none sm:p-8 lg:w-1/3"
-    >
-      <div class="mb-4">
-        <h3 class="text-2xl font-bold text-neutral-100 sm:text-3xl">
-          {pricing.starterKit.name}
-        </h3>
-        <p class="text-indigo-300">{pricing.starterKit.description}</p>
-      </div>
+  {/* Contains the three pricing packages */}
+  <div
+    class="grid items-center gap-6 sm:grid-cols-2 lg:grid-cols-3 lg:items-stretch"
+  >
+    {
+      packages.map((product: Product) => (
+        <div
+          class:list={[
+            'flex h-full flex-col rounded-xl p-6 sm:p-8',
+            product.popular
+              ? 'bg-linear-to-tr from-[#c8912f] to-[#d5b25a] shadow-xl lg:scale-105'
+              : 'bg-gray-800',
+          ]}
+        >
+          <div class="mb-4 flex items-start justify-between gap-4">
+            <div>
+              <h3 class="text-2xl font-bold text-neutral-100 sm:text-3xl">
+                {product.name}
+              </h3>
+              <p
+                class:list={[
+                  product.popular ? 'text-orange-200' : 'text-neutral-400',
+                ]}
+              >
+                {product.description}
+              </p>
+            </div>
+            {product.popular && (
+              <span class="inline-block rounded-full bg-orange-200/60 px-3 py-1 text-center text-xs font-bold tracking-wider text-orange-600 uppercase">
+                {pricing.badge}
+              </span>
+            )}
+          </div>
 
-      <div class="mb-4">
-        <span class="text-4xl font-bold text-neutral-200"
-          >{pricing.starterKit.price}</span
-        >
-        <span class="text-lg font-bold text-neutral-300"
-          >{pricing.starterKit.cents}</span
-        >
-        <span class="ms-3 text-sm text-indigo-200"
-          >{pricing.starterKit.billingFrequency}</span
-        >
-      </div>
-      {
-        /* Features list - automatically created by mapping over `features` array */
-      }
-      <ul class="mb-6 space-y-2 text-neutral-300">
-        {
-          pricing.starterKit.features.map((feature: string) => (
-            <li class="flex items-center gap-1.5">
-              <Icon name="checkCircle" />
+          <div class="mb-4">
+            <span
+              class:list={[
+                'text-4xl font-bold',
+                product.popular ? 'text-neutral-100' : 'text-neutral-200',
+              ]}
+            >
+              {product.price}
+            </span>
+          </div>
+          {/* Features list - automatically created by mapping over `features` array */}
+          <ul
+            class:list={[
+              'mb-6 space-y-2',
+              product.popular ? 'text-orange-100' : 'text-neutral-300',
+            ]}
+          >
+            {product.features.map((feature: string) => (
+              <li class="flex items-center gap-1.5">
+                <Icon name="checkCircle" />
 
-              <span>{feature}</span>
-            </li>
-          ))
-        }
-      </ul>
-      {/* CTA for purchasing the product */}
-      <a
-        href={pricing.starterKit.purchaseLink}
-        class="block rounded-lg bg-gray-500 px-8 py-3 text-center text-sm font-bold text-gray-100 ring-indigo-300 outline-hidden transition duration-100 hover:bg-gray-600 focus-visible:ring-3 active:text-gray-300 md:text-base"
-        >{pricing.starterKit.purchaseBtnTitle}</a
-      >
-    </div>
-    {/* Professional Toolbox product details */}
-    <div
-      class="w-full rounded-xl bg-linear-to-tr from-[#FF512F] to-[#F09819] p-6 shadow-xl sm:w-1/2 sm:p-8"
-    >
-      <div
-        class="mb-4 flex flex-col items-start justify-between gap-4 lg:flex-row"
-      >
-        <div>
-          <h3 class="text-2xl font-bold text-neutral-100 sm:text-3xl">
-            {pricing.professionalToolbox.name}
-          </h3>
-          <p class="text-orange-200">
-            {pricing.professionalToolbox.description}
-          </p>
+                <span>{feature}</span>
+              </li>
+            ))}
+          </ul>
+          {/* CTA for purchasing the product */}
+          <a
+            href={product.purchaseLink}
+            class:list={[
+              'mt-auto block rounded-lg px-8 py-3 text-center text-sm font-bold outline-hidden transition duration-300 focus-visible:ring-3 md:text-base',
+              product.popular
+                ? 'bg-orange-200/40 text-neutral-100 ring-orange-300 hover:bg-orange-300 active:bg-orange-400'
+                : 'bg-gray-500 text-gray-100 ring-yellow-500 hover:bg-gray-600 active:text-gray-300',
+            ]}
+          >
+            {product.purchaseBtnTitle}
+          </a>
         </div>
-
-        <span
-          class="bg-opacity-50 order-first inline-block rounded-full bg-orange-200/60 px-3 py-1 text-center text-xs font-bold tracking-wider text-orange-600 uppercase lg:order-none"
-          >{pricing.badge}</span
-        >
-      </div>
-
-      <div class="mb-4">
-        <span class="text-6xl font-bold text-neutral-100"
-          >{pricing.professionalToolbox.price}</span
-        >
-        <span class="text-lg font-bold text-orange-100"
-          >{pricing.professionalToolbox.cents}</span
-        >
-        <span class="ms-3 text-orange-200"
-          >{pricing.professionalToolbox.billingFrequency}</span
-        >
-      </div>
-      {
-        /* Features list - automatically created by mapping over `features` array */
-      }
-      <ul class="mb-6 space-y-2 text-orange-100">
-        {
-          pricing.professionalToolbox.features.map((feature: string) => (
-            <li class="flex items-center gap-1.5">
-              <Icon name="checkCircle" />
-
-              <span>{feature}</span>
-            </li>
-          ))
-        }
-      </ul>
-      {/* CTA for purchasing the product */}
-      <a
-        href={pricing.professionalToolbox.purchaseLink}
-        class="bg-opacity-50 block rounded-lg bg-orange-200/40 px-8 py-3 text-center text-sm font-bold text-neutral-100 ring-orange-300 outline-hidden transition duration-300 hover:bg-orange-300 focus-visible:ring-3 active:bg-orange-400 md:text-base"
-        >{pricing.professionalToolbox.purchaseBtnTitle}</a
-      >
-    </div>
+      ))
+    }
   </div>
   {/* Call to action for Enterprise Solutions */}
   <div class="mt-8 flex items-center justify-center gap-x-3 md:mt-12">

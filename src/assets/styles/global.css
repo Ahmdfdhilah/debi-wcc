@@ -54,29 +54,31 @@
   --color-neutral-900: oklch(0.205 0 0);
   --color-neutral-950: oklch(0.145 0 0);
 
-  --color-yellow-50: oklch(0.987 0.026 102.212);
-  --color-yellow-100: oklch(0.973 0.071 103.193);
-  --color-yellow-200: oklch(0.945 0.129 101.54);
-  --color-yellow-300: oklch(0.905 0.182 98.111);
-  --color-yellow-400: oklch(0.852 0.199 91.936);
-  --color-yellow-500: oklch(0.795 0.184 86.047);
-  --color-yellow-600: oklch(0.681 0.162 75.834);
-  --color-yellow-700: oklch(0.554 0.135 66.442);
-  --color-yellow-800: oklch(0.476 0.114 61.907);
-  --color-yellow-900: oklch(0.421 0.095 57.708);
-  --color-yellow-950: oklch(0.286 0.066 53.813);
+  /* Wedding palette — "yellow" slot remapped to CHAMPAGNE GOLD (aksen utama) */
+  --color-yellow-50: #fbf8f0;
+  --color-yellow-100: #f6efda;
+  --color-yellow-200: #eedfb1;
+  --color-yellow-300: #e3c983;
+  --color-yellow-400: #d5b25a;
+  --color-yellow-500: #c09b3d;
+  --color-yellow-600: #a48132;
+  --color-yellow-700: #836528;
+  --color-yellow-800: #674f22;
+  --color-yellow-900: #55411f;
+  --color-yellow-950: #30240f;
 
-  --color-orange-50: oklch(0.98 0.016 73.684);
-  --color-orange-100: oklch(0.954 0.038 75.164);
-  --color-orange-200: oklch(0.901 0.076 70.697);
-  --color-orange-300: oklch(70.72% 0.182 40.56);
-  --color-orange-400: oklch(67.4% 0.2072 39.23);
-  --color-orange-500: oklch(61.86% 0.1946 38.88);
-  --color-orange-600: oklch(0.646 0.222 41.116);
-  --color-orange-700: oklch(0.553 0.195 38.402);
-  --color-orange-800: oklch(0.47 0.157 37.304);
-  --color-orange-900: oklch(0.408 0.123 38.172);
-  --color-orange-950: oklch(0.266 0.079 36.259);
+  /* Wedding palette — "orange" slot remapped to DEEP/ANTIQUE GOLD (aksen kedua/CTA) */
+  --color-orange-50: #fbf4e4;
+  --color-orange-100: #f5e6c2;
+  --color-orange-200: #ecd291;
+  --color-orange-300: #ddb457;
+  --color-orange-400: #c8912f;
+  --color-orange-500: #ad7a22;
+  --color-orange-600: #8f631d;
+  --color-orange-700: #714d1a;
+  --color-orange-800: #5b3f19;
+  --color-orange-900: #4c3518;
+  --color-orange-950: #2b1d0c;
 
   --color-red-50: oklch(0.971 0.013 17.38);
   --color-red-100: oklch(0.936 0.032 17.717);

@@ -1,22 +1,29 @@
 ---
-import { Image } from 'astro:assets';
 import Icon from '../../ui/icons/Icon.astro';
 
-const { content, author, role, avatarSrc } = Astro.props;
+const { content, author, role } = Astro.props;
 
 interface Props {
   content: string;
   author: string;
   role: string;
-  avatarSrc: string;
 }
+
+// Monogram inisial dari nama (mis. "Dinda & Raka" -> "DR")
+const initials = author
+  .split(/\s*&\s*|\s+/)
+  .filter(Boolean)
+  .map(w => w[0])
+  .slice(0, 2)
+  .join('')
+  .toUpperCase();
 ---
 
 <blockquote class="relative">
   <Icon name="quotation" />
 
   <div class="relative z-10">
-    <p class="text-xl text-neutral-800 italic dark:text-neutral-200">
+    <p class="text-xl text-neutral-200 italic">
       {content}
     </p>
   </div>
@@ -24,16 +31,14 @@ interface Props {
   <div class="mt-6">
     <div class="flex items-center">
       <div class="shrink-0">
-        <Image
-          class="h-8 w-8 rounded-full"
-          src={avatarSrc}
-          alt="Avatar Description"
-          loading={'eager'}
-          inferSize
-        />
+        <span
+          class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-yellow-500/40 bg-neutral-800 text-sm font-bold tracking-wide text-yellow-400"
+        >
+          {initials}
+        </span>
       </div>
       <div class="ms-4 grow">
-        <div class="font-bold text-neutral-800 dark:text-neutral-200">
+        <div class="font-bold text-neutral-200">
           {author}
         </div>
         <div class="text-xs text-neutral-500">{role}</div>

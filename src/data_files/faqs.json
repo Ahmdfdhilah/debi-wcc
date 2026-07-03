@@ -1,29 +1,29 @@
 {
-  "subTitle": "Ask us anything about our brand and products, and get factual responses.",
+  "subTitle": "Pertanyaan yang paling sering ditanyakan calon pengantin sebelum booking.",
   "faqs": [
     {
-      "question": "What types of tools are included in the Starter Kit?",
-      "answer": "The Starter Kit features essential hand and power tools for diverse DIY projects, including hammers, drills, screwdrivers, and a variety of fasteners. It's a curated selection to help beginners and experienced DIYers alike tackle most home improvement tasks."
+      "question": "Apa bedanya wedding content creator dengan videografer biasa?",
+      "answer": "Videografer fokus pada video sinematik yang butuh waktu edit lama. Wedding content creator merekam momen secara real-time dengan gaya kekinian (banyak pakai gawai/kamera ringan), ikut mengarahkan gaya, lalu mengedit cepat agar konten siap diposting ke Reels, Story, dan TikTok saat momen masih hangat. Keduanya bisa saling melengkapi."
     },
     {
-      "question": "Can I upgrade from the Starter Kit to the Professional Toolbox?",
-      "answer": "Absolutely! You can upgrade to the Professional Toolbox at any time to access a wider range of high-quality tools, enjoy priority customer support, and receive exclusive content. Contact our support team for a seamless transition."
+      "question": "Berapa lama hasil konten bisa saya terima?",
+      "answer": "Untuk Paket Basic, hasil dikirim maksimal 48 jam setelah acara. Untuk Paket Premium, kamu mendapat same day edit yang tayang di hari-H, dan seluruh konten dikirim dalam 24 jam. Kami sengaja gerak cepat supaya euforia pernikahanmu bisa langsung dibagikan."
     },
     {
-      "question": "What discounts are available for bulk orders through the Professional Toolbox plan?",
-      "answer": "Professional Toolbox members are entitled to exclusive discounts on bulk orders, the percentage of which may vary depending on the order volume. Get in touch with us to discuss your needs, and we'll provide a tailored discount structure."
+      "question": "Apakah tim ikut mengarahkan saat pengambilan konten?",
+      "answer": "Ya. Kami tidak hanya diam merekam. Tim kami membantu mengarahkan pose, angle, dan momen agar kamu tampil natural dan tidak kaku di depan kamera. Tujuannya agar hasilnya autentik namun tetap enak dilihat."
     },
     {
-      "question": "What kind of customer support can I expect?",
-      "answer": "All our customers receive dedicated email support. With the Starter Kit, you'll receive our standard support, while the Professional Toolbox plan upgrades you to priority support, meaning faster response times and specialized assistance."
+      "question": "Apakah bisa request lagu atau gaya editing tertentu?",
+      "answer": "Tentu. Sebelum hari-H kami diskusi dulu soal referensi, mood, dan lagu yang kamu suka. Kamu juga bisa berbagi moodboard atau contoh video yang jadi inspirasimu, lalu kami sesuaikan dengan tren dan karakter pasangan."
     },
     {
-      "question": "How current are the online resources and tutorials?",
-      "answer": "We regularly update our online resources and tutorials to reflect the latest trends in DIY and construction, as well as introductions to new tools and techniques. Our material aims to be comprehensive and user-friendly for all skill levels."
+      "question": "Apakah menerima acara di luar kota?",
+      "answer": "Bisa. Kami melayani area Jakarta dan sekitarnya, serta terbuka untuk acara luar kota dengan tambahan biaya transportasi dan akomodasi. Hubungi kami untuk penawaran khusus sesuai lokasi acaramu."
     },
     {
-      "question": "Does ScrewFast offer services for large-scale construction projects?",
-      "answer": "Yes, our Enterprise Solutions are designed for larger companies requiring comprehensive services. We provide consultation, planning, and supply of high-grade tools and materials, as well as staffing solutions for substantial construction needs. Contact us for a customized quote."
+      "question": "Bagaimana cara booking dan apakah ada DP?",
+      "answer": "Cukup chat kami via WhatsApp untuk cek ketersediaan tanggal. Setelah paket dipilih, tanggal diamankan dengan DP, dan pelunasan dilakukan mendekati hari acara. Slot per bulan terbatas, jadi disarankan booking jauh-jauh hari."
     }
   ]
 }

@@ -1,14 +1,24 @@
-import ogImageSrc from '@images/social.png';
+import ogImageSrc from '@images/logo-debi-wcc.png';
 
 export const SITE = {
-  title: 'ScrewFast',
-  tagline: 'Top-quality Hardware Tools',
+  title: 'Debi WCC',
+  tagline: 'Wedding Content Creator',
   description:
-    'ScrewFast offers top-tier hardware tools and expert construction services to meet all your project needs. Start exploring and contact our sales team for superior quality and reliability.',
+    'Debi WCC adalah tim wedding content creator yang merekam, mengarahkan, dan mengedit momen pernikahanmu secara real-time. Hasil siap posting untuk Reels, Story, dan TikTok dalam 24 jam.',
   description_short:
-    'ScrewFast offers top-tier hardware tools and expert construction services to meet all your project needs.',
-  url: 'https://screwfast.uk',
-  author: 'Emil Gulamov',
+    'Tim wedding content creator: dokumentasi, pengarahan, dan editing momen pernikahanmu — hasil siap posting dalam 24 jam.',
+  url: 'https://example.com',
+  author: 'Debi WCC',
+};
+
+// Kontak & sosial media Debi WCC — ganti dengan data asli usahamu.
+export const CONTACT = {
+  whatsapp: 'https://wa.me/6287823444090',
+  phone: '+62 878-2344-4090',
+  email: 'halo@debiwcc.com',
+  instagram: 'https://instagram.com/debiwcc',
+  tiktok: 'https://www.tiktok.com/@debiwcc',
+  city: 'Jakarta & sekitarnya (tersedia luar kota)',
 };
 
 export const SEO = {
@@ -17,7 +27,7 @@ export const SEO = {
   structuredData: {
     '@context': 'https://schema.org',
     '@type': 'WebPage',
-    inLanguage: 'en-US',
+    inLanguage: 'id-ID',
     '@id': SITE.url,
     url: SITE.url,
     name: SITE.title,
@@ -32,12 +42,12 @@ export const SEO = {
 };
 
 export const OG = {
-  locale: 'en_US',
+  locale: 'id_ID',
   type: 'website',
   url: SITE.url,
-  title: `${SITE.title}: : Hardware Tools & Construction Services`,
+  title: `${SITE.title}: Jasa Wedding Content Creator`,
   description:
-    "Equip your projects with ScrewFast's top-quality hardware tools and expert construction services. Trusted by industry leaders, ScrewFast offers simplicity, affordability, and reliability. Experience the difference with user-centric design and cutting-edge tools. Start exploring now!",
+    'Debi WCC merekam, mengarahkan, dan mengedit momen pernikahanmu secara real-time. Live update Story, Reels, behind the scene, hingga same day edit — hasil autentik dan siap posting dalam 24 jam. Booking tanggalmu sekarang!',
   image: ogImageSrc,
 };
 

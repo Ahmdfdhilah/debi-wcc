@@ -44,8 +44,8 @@ export const GET: APIRoute = async () => {
   );
 
   const manifest = {
-    short_name: 'ScrewFast',
-    name: 'ScrewFast',
+    short_name: 'Debi WCC',
+    name: 'Debi WCC — Wedding Content Creator',
     icons,
     display: 'minimal-ui',
     id: '/',

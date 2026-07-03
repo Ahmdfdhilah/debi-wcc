@@ -14,7 +14,6 @@ const {
   secondaryBtn,
   secondaryBtnURL,
   withReview,
-  avatars,
   starCount,
   rating,
   reviews,
@@ -31,7 +30,6 @@ interface Props {
   secondaryBtn?: string;
   secondaryBtnURL?: string;
   withReview?: boolean;
-  avatars?: Array<string>;
   starCount?: number;
   rating?: string;
   reviews?: string;
@@ -82,7 +80,6 @@ interface Props {
     {
       withReview ? (
         <ReviewComponent
-          avatars={avatars}
           starCount={starCount}
           rating={rating}
           reviews={reviews}
